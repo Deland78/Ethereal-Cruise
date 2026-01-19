@@ -37,4 +37,4 @@
 - **The Grip**: Holding Noel's elbow/hand tightly.
 - **The Stare**: Deep eye contactith her mismatched eyes (one tech, one bio).
 - **Adjustment**: Physically adjusting Noel's posture/hair as if she were a doll/child.
-- **Dismisal**: Dismisses people with a small wave of her hand, regardless of social class because she is above them all - at lease for one more day.
+- **Dismisal**: Dismisses people with a small wave of her hand, regardless of social class because she is above them all - at least for one more day.

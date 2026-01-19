@@ -15,10 +15,16 @@ Validate continuity (facts, timeline, knowledge states) and add purposeful callb
 
 ### Steps
 1. Verify timeline, injuries, weather, distances, and character knowledge.
-2. Flag contradictions or unclear cause-effect chains.
-3. Add 1-2 subtle callbacks to earlier motifs/objects.
-4. Add 1 foreshadow beat consistent with the chapter promise.
-5. Update scene_tracker with any knowledge/object/relationship changes from this chapter.
+2. **Verify Relationship Continuity**: For each character interaction in the scene:
+   - Read `bible/relationship-matrix.md`
+   - Check if characters have met before (cell is not empty)
+   - If they have met: verify scene acknowledges prior relationship
+   - Flag any re-introductions of known characters
+   - Flag any repeated first-meeting descriptions
+3. Flag contradictions or unclear cause-effect chains.
+4. Add 1-2 subtle callbacks to earlier motifs/objects (use story-arc setup/payoff map).
+5. Add 1 foreshadow beat consistent with the chapter promise (use story-arc setup/payoff map).
+6. Update scene_tracker with any knowledge/object/relationship changes from this chapter.
 
 ## Output Format
 ## Continuity Checks

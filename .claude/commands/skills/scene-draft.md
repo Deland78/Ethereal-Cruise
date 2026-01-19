@@ -15,14 +15,19 @@ Draft a single scene in Watcher voice with clear beats, sensory grounding, confl
 
 ### Steps
 1. BEFORE DRAFTING: Load and verify against World Rules hard constraints.
-2. Start with sensory grounding + immediate stakes.
-3. Establish POV desire in the first 10% of scene.
-4. Escalate through proximity, power, or urgency.
-5. DURING DRAFTING: Enforce POV character's voice profile (sentence rhythm, vocabulary, what they notice).
-6. Insert micro-exposition only when triggered by action/object/memory.
-7. Execute the turn: reversal, discovery, decision, or interruption.
-8. End on propulsion: a threat, question, consequence, or uneasy relief.
-9. AFTER DRAFTING: Verify against anti-AI checklist.
+2. **Check Relationship Matrix**: For each character in scene outline:
+   - Read `bible/relationship-matrix.md`
+   - If cell (POV Character, Other Character) is NOT empty → they have met before
+   - Acknowledge prior relationship in scene (don't re-introduce as first meeting)
+   - If cell IS empty → first meeting → introduce character with full description
+3. Start with sensory grounding + immediate stakes.
+4. Establish POV desire in the first 10% of scene.
+5. Escalate through proximity, power, or urgency.
+6. DURING DRAFTING: Enforce POV character's voice profile (sentence rhythm, vocabulary, what they notice).
+7. Insert micro-exposition only when triggered by action/object/memory.
+8. Execute the turn: reversal, discovery, decision, or interruption.
+9. End on propulsion: a threat, question, consequence, or uneasy relief.
+10. AFTER DRAFTING: Verify against anti-AI checklist.
 
 ## Output Format
 - Drafted scene
